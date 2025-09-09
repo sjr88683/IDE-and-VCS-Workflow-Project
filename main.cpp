@@ -4,12 +4,14 @@ using namespace std;
 
 int main() 
 {
-  char first, middle, last;
-  // Store your initials in these variables
-  first = 'S';
-  middle = 'J';
-  last = 'R';
+  string name, address, phoneNumber;
+  // Store your information in these variables
+  name = "Sovanna Ros";
+  address = "2920 North Amrmistead Ave";
+  phoneNumber = "7576375416";
 
-  cout << first << middle << last;
+  cout << name << endl;
+  cout << address << endl;
+  cout << phoneNumber << endl;
   return 0;
 }
